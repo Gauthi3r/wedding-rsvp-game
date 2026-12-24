@@ -1,0 +1,6 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: #122023; font: 400 1rem/1.5 system-ui, sans-serif; -webkit-text-size-adjust: 100%; }
+h1, h2, p, ol, dl, dd { margin: 0; padding: 0; }
+input { width: 100%; appearance: none; }
+button { display: inline-grid; place-items: center; min-height: 52px; padding: 0 28px; border: 0; border-radius: 999px; color: inherit; font: inherit; cursor: pointer; }
+button:disabled { opacity: .6; cursor: progress; }
